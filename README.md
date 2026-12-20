@@ -24,6 +24,8 @@ build, test and launch what they need. Most of the code is private. Some of what
 
 - **[qa-acceptance-harness](https://github.com/alihaidar2950/qa-acceptance-harness)**: acceptance tests that
   prove they can fail. It breaks the app on purpose and checks that the right test goes red.
+- **[cifi](https://github.com/alihaidar2950/cifi)**: a GitHub Action that reads a failed CI run and posts the
+  likely cause on the pull request.
 - **[claude-ai-team-meeting](https://github.com/alihaidar2950/claude-ai-team-meeting)**: Claude joins a Google
   Meet as four agents, each with its own voice, in Arabic and English.
 
